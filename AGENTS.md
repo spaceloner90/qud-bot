@@ -43,7 +43,9 @@ owner sets each next goal.
 - **Privacy:** keep the owner's personal details out of external requests and out of the repo. Machine
   paths go in the git-ignored `local/paths.json`. Before every push, scan what's being committed (email,
   names, usernames in paths, folder names) and commit with the GitHub noreply identity set in the repo's
-  git config, not a personal email.
+  git config, not a personal email. The owner's own characters (played by hand, analysed with F8) get a
+  `runs/<game id>/` folder too. Keep it out of git with a line in `.git/info/exclude`, which is never
+  committed.
 - **Stop at the owner's goal.** When the explicit goal is reached (e.g. level 5), finish the encounter you're
   in, then stop and hand over with a summary. Choosing the next goal is the owner's.
 - **When things go badly** (sharp HP loss, near death, the same failure twice, a routine misbehaving):

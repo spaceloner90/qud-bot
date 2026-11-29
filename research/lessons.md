@@ -23,6 +23,14 @@ Ways of looking, not item rules. Each came from something available that went un
   (a camp meal when hungry, rest, refills). Missed in Joppa: a ranged weapon and the free meal while
   Hungry. Learnings are meant to be universal like this; past runs' logs are for when we're stuck or
   diagnosing, not a script to follow (the user, 2026-11-26).
+- **In a settlement, talk to everyone who could give a quest or trade, and talk to them again after
+  progress** (the owner, 2026-11-27). Every resident gets at least one conversation: villagers, merchants,
+  and above all anyone whose name carries a role or allegiance ("watervine farmer and Mechanimist
+  convert"). Their options, and anything behind "work", decide what's on offer. Go back to them after
+  significant progress with that settlement or that faction: a quest finished there, reputation gained, a
+  level or two. Offers change with standing and with what we've done. Missed: ten characters walked past
+  Joppa's convert and never got "O Glorious Shekhinah!", which the owner found by hand. Keep a list of who
+  has been talked to, and when, in the run's world notes.
 - **When I drive by hand, the bot's background routines stop** (auto-eat, auto-cook, status checks, gear
   checks). In hand-driven stretches (towns, travel), do those checks myself.
 - **Know what an estimate leaves out before trusting it**: our threat estimate doesn't model skill to-hit

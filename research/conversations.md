@@ -21,4 +21,8 @@ What talking does in this game, learned by doing it by hand first (2026-11-24, J
 | Argyve, the tinker | sheet-metal hut, south-west (6,19) | Mumbles and dismisses us, then **Quest: Fetch Argyve a Knickknack**: find an artifact in the regions around Joppa ("scoop the surface of the marsh, or head east to the rust wells, or wander into the Desert"). |
 | Not talked to yet | | Warden Yrame, Ctesiphus, Tam (dromad merchant), the farmers |
 
+(2026-11-27: still never done by any bot run. The owner found that the *watervine farmer and Mechanimist
+convert* gives the quest "O Glorious Shekhinah!". That convert appears in every character's Joppa. See
+lessons.md: talk to every resident, and again after progress.)
+
 Generic pattern so far: most villagers share the same options (name, village, work, water ritual, trade, end). Unique content sits behind "work".

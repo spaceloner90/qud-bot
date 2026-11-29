@@ -148,6 +148,11 @@ missing or code-only there). Imported by CLAUDE.md. Facts, not rules (rules are 
   so pick deliberately; the ubernostrum was accepted (+150 XP). A broken artifact is accepted too.
   Follow-up quest: Weirdwire Conduit (200 feet of wire from the rust wells). After his quests he trades
   with us (bought spare gear for 64 drams). His hut: walls (3-12, 17-21), gap in the north wall at (7,17).
+- **A tonic on another creature can do nothing** (the owner, 2026-11-27): Eschelstadt II, High Priest of
+  the Stilt (level 30), "metabolized" a love injector with no effect. Cause unverified. The wiki's tonic
+  rule: past a creature's tonic limit (one active tonic by default), a Toughness save decides whether the
+  new one is cancelled for its overdose effect. The snapshot showed him only as "hampered". Look at a target's
+  effects before spending a tonic on it.
 - **Identifying artifacts**: Tam "doesn't have the skill"; Argyve offered none (vendor examine untried).
   Examining one ourselves can break it. Unidentified, a trader pays less than a dram; Tam's $85 was his
   asking price.
